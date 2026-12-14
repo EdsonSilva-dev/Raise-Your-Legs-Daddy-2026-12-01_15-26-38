@@ -12,7 +12,7 @@ PlayerSettings:
   targetDevice: 2
   useOnDemandResources: 0
   accelerometerFrequency: 60
-  companyName: DefaultCompany
+  companyName: Edson Sousa 77530
   productName: Raise Your Legs Daddy!
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
@@ -690,11 +690,11 @@ PlayerSettings:
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
   enableDirectStorage: 0
-  cloudProjectId: 
+  cloudProjectId: 588b769f-ad65-4091-87b8-3429bf723cd9
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: 
-  organizationId: 
+  projectName: Raise Your Legs Daddy! 2026-12-01_15-27-00
+  organizationId: jesuscplays
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
   hmiLoadingImage: {fileID: 0}

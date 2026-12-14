@@ -6,7 +6,16 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
+    path: Assets/Scenes/MainMenu.unity
+    guid: 497d33ae5f03f0e4fb053b22312ef795
+  - enabled: 1
+    path: Assets/Scenes/Level01_UrbanAlley.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Level2_GoodDream.unity
+    guid: f15265e00471b3a4698c3b8f0b44a421
+  - enabled: 1
+    path: Assets/Scenes/WinScreen.unity
+    guid: 56e7a4e7c4682964399648da9a24a1fa
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
